@@ -1,0 +1,374 @@
+.page {
+  --navy: #071b33;
+  --navy-light: #102b49;
+  --turquoise: #24c7bd;
+  --orange: #ff8a34;
+  --white: #ffffff;
+  --muted: #aebdcd;
+
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 0 7%;
+  color: var(--white);
+  background:
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(36, 199, 189, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #06172c 0%, #09213c 55%, #071b33 100%);
+}
+
+.navbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  height: 92px;
+  margin: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  text-decoration: none;
+}
+
+.logo strong {
+  margin-left: 5px;
+  color: var(--turquoise);
+  font-weight: 800;
+}
+
+.logo i {
+  width: 8px;
+  height: 8px;
+  margin: 13px 0 0 3px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.navLink {
+  padding: 11px 19px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 99px;
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.navLink:hover {
+  border-color: var(--turquoise);
+  background: rgba(36, 199, 189, 0.08);
+}
+
+.hero {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  min-height: calc(100vh - 180px);
+  max-width: 720px;
+  margin: auto;
+  margin-left: max(0px, calc((100% - 1280px) / 2));
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 0 120px;
+}
+
+.badge {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 27px;
+  padding: 8px 13px;
+  border: 1px solid rgba(36, 199, 189, 0.25);
+  border-radius: 99px;
+  color: #b8fff9;
+  background: rgba(36, 199, 189, 0.08);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--turquoise);
+  box-shadow: 0 0 12px var(--turquoise);
+}
+
+.hero h1 {
+  max-width: 700px;
+  margin: 0;
+  font-size: clamp(54px, 7vw, 92px);
+  font-weight: 750;
+  line-height: 0.98;
+  letter-spacing: -5px;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--turquoise);
+}
+
+.description {
+  max-width: 610px;
+  margin: 29px 0 0;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 36px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  min-height: 53px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.primaryButton {
+  gap: 25px;
+  padding: 0 24px;
+  color: var(--navy);
+  background: var(--turquoise);
+  text-decoration: none;
+  box-shadow: 0 12px 35px rgba(36, 199, 189, 0.18);
+  transition: 0.2s ease;
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  background: #42d8cf;
+}
+
+.primaryButton span {
+  font-size: 20px;
+}
+
+.secondaryButton {
+  padding: 0 21px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #8fa2b7;
+}
+
+.features {
+  display: flex;
+  gap: 35px;
+  margin-top: 62px;
+}
+
+.features > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.featureIcon {
+  margin-top: 4px;
+  color: var(--orange);
+  font-size: 10px;
+}
+
+.features p {
+  margin: 0;
+  color: #8194a9;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.features strong {
+  display: block;
+  color: #dce7f0;
+  font-size: 13px;
+}
+
+.visual {
+  position: absolute;
+  top: 50%;
+  right: 8%;
+  width: 430px;
+  height: 430px;
+  transform: translateY(-50%);
+}
+
+.circleOne,
+.circleTwo {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.circleOne {
+  inset: 15px;
+  border: 1px solid rgba(36, 199, 189, 0.15);
+}
+
+.circleTwo {
+  inset: 80px;
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+}
+
+.mapPin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 105px;
+  height: 105px;
+  border-radius: 52% 52% 52% 12%;
+  background: linear-gradient(135deg, var(--turquoise), #12938d);
+  box-shadow: 0 25px 60px rgba(36, 199, 189, 0.28);
+  transform: translate(-50%, -60%) rotate(-45deg);
+}
+
+.mapPin div {
+  position: absolute;
+  top: 31px;
+  left: 31px;
+  width: 43px;
+  height: 43px;
+  border: 10px solid var(--navy);
+  border-radius: 50%;
+  transform: rotate(45deg);
+}
+
+.locationCard {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  min-width: 210px;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 14px;
+  background: rgba(16, 43, 73, 0.8);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(12px);
+}
+
+.locationCard > span {
+  color: var(--orange);
+}
+
+.locationCard strong,
+.locationCard small {
+  display: block;
+}
+
+.locationCard strong {
+  font-size: 14px;
+}
+
+.locationCard small {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.cardOne {
+  top: 70px;
+  left: -10px;
+}
+
+.cardTwo {
+  right: -20px;
+  bottom: 65px;
+}
+
+.footer {
+  position: absolute;
+  right: 7%;
+  bottom: 23px;
+  left: 7%;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  color: #62778d;
+  font-size: 12px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 1050px) {
+  .visual {
+    right: -160px;
+    opacity: 0.45;
+  }
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 0 22px;
+  }
+
+  .navbar {
+    height: 75px;
+  }
+
+  .navLink {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 90px 0 140px;
+  }
+
+  .hero h1 {
+    font-size: 55px;
+    letter-spacing: -3px;
+  }
+
+  .description {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .features {
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 45px;
+  }
+
+  .visual {
+    top: 330px;
+    right: -300px;
+    opacity: 0.2;
+  }
+
+  .footer {
+    right: 22px;
+    bottom: 18px;
+    left: 22px;
+    gap: 7px;
+    flex-direction: column;
+  }
+}
