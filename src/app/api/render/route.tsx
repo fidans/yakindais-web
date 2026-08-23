@@ -262,11 +262,18 @@ async function createJobImage(
             <div
               style={{
                 display: "flex",
+                alignSelf: "flex-start",
+                maxWidth: "920px",
+                boxSizing: "border-box",
+                padding: "14px 24px 17px",
+                borderRadius: "16px",
+                background: "rgba(6, 47, 95, 0.94)",
                 color: COLORS.white,
                 fontSize: position.length > 24 ? "68px" : "88px",
                 lineHeight: 1,
                 fontWeight: 900,
                 letterSpacing: "-2px",
+                boxShadow: "0 8px 25px rgba(0, 0, 0, 0.25)",
               }}
             >
               {position}
